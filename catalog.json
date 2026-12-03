@@ -1,0 +1,243 @@
+[
+  {
+    "id": "openEDMDelay",
+    "repo": "openEDMDelay-releases",
+    "name": "openEDMDelay",
+    "description": "Beat-synced eight-tap delay with ping-pong, digital, tape, BBD and lo-fi modes, selectable high/low-pass slopes, ducking and glitch effects.",
+    "category": "Delay",
+    "bundleNames": {
+      "VST3": "openEDMDelay.vst3",
+      "AU": "openEDMDelay.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openWallLimiter",
+    "repo": "openWallLimiter-releases",
+    "name": "openWallLimiter",
+    "description": "Five limiter characters with selectable high/low-pass filters, true-peak protection and LUFS loudness metering.",
+    "category": "Mastering",
+    "bundleNames": {
+      "VST3": "openWallLimiter.vst3",
+      "AU": "openWallLimiter.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openGlitchFX",
+    "repo": "openGlitchFX-releases",
+    "name": "openGlitchFX",
+    "description": "Beat-synced 32-step glitch sequencer for buffer stutters, reverse slices, tape stops, and pitch shifts.",
+    "category": "Creative",
+    "bundleNames": {
+      "VST3": "openGlitchFX.vst3"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openEDMFilter",
+    "repo": "openEDMFilter-releases",
+    "name": "openEDMFilter",
+    "description": "Dual multimode filters with tempo-synced modulation, envelope followers, and analog-style drive.",
+    "category": "Filter",
+    "bundleNames": {
+      "VST3": "openEDMFilter.vst3",
+      "AU": "openEDMFilter.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openEDMKick",
+    "repo": "openEDMKick-releases",
+    "name": "openKicker",
+    "description": "12-note tuned kick drum synth with Simple and Advanced modes, Locked-In WAV caching, Beat-4 synced reverse, bitcrush FX, and auto build patterns.",
+    "category": "Instrument",
+    "aliases": [
+      "openKicker"
+    ],
+    "bundleNames": {
+      "VST3": [
+        "openKicker.vst3",
+        "openEDMKick.vst3"
+      ],
+      "AU": [
+        "openKicker.component",
+        "openEDMKick.component"
+      ]
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openFruit",
+    "repo": "openFruit-releases",
+    "name": "openFruit",
+    "description": "16-track sample tracker and step sequencer with pitch detection, 1/16-1/64 micro-timing, semitone tuning, and four-pattern pages.",
+    "category": "Instrument",
+    "bundleNames": {
+      "VST3": "openFruit.vst3",
+      "AU": "openFruit.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openClapper",
+    "repo": "openClapper-releases",
+    "name": "openClapper",
+    "description": "EDM and Trance clap synth with multi-burst flam, 12-note chromatic tuning, impact distortion, gated reverb, and brickwall limiter.",
+    "category": "Instrument",
+    "bundleNames": {
+      "VST3": "openClapper.vst3",
+      "AU": "openClapper.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openSmacker",
+    "repo": "openSmacker-releases",
+    "name": "openSmacker",
+    "description": "Tunable dance snare, bell, and tom-tom drum synthesizer with four voice models, 72 EDM and trance presets, FM overtone ring, gated reverb, and WAV lock-in.",
+    "category": "Instrument",
+    "bundleNames": {
+      "VST3": "openSmacker.vst3",
+      "AU": "openSmacker.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openHatter",
+    "repo": "openHatter-releases",
+    "name": "openHatter",
+    "description": "Tunable off-beat open hi-hat synth for EDM and underground trance with 6-oscillator metallic matrix, air sizzle, reverse swell, and gated reverb.",
+    "category": "Instrument",
+    "bundleNames": {
+      "VST3": "openHatter.vst3",
+      "AU": "openHatter.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openSausage",
+    "repo": "openSausage-releases",
+    "name": "openSausage",
+    "description": "Four-knob saturation, reverb, pitch rise, and stereo width processor with selectable saturation algorithms.",
+    "category": "Creative",
+    "bundleNames": {
+      "VST3": "openSausage.vst3",
+      "AU": "openSausage.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openDucker",
+    "repo": "openDucker-releases",
+    "name": "openDucker",
+    "description": "Host-synced and free-running rhythmic ducking with four recovery curves, six beat rates, and audition trigger.",
+    "category": "Dynamics",
+    "bundleNames": {
+      "VST3": "openDucker.vst3",
+      "AU": "openDucker.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openTunerEQ",
+    "repo": "openTunerEQ-releases",
+    "name": "openTunerEQ",
+    "description": "Five-band musical equalizer with note tuning, chromatic snapping, and interactive spectrum display.",
+    "category": "Equalizer",
+    "bundleNames": {
+      "VST3": "openTunerEQ.vst3",
+      "AU": "openTunerEQ.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "openBassSpace",
+    "repo": "openBassSpace-releases",
+    "name": "openBassSpace",
+    "description": "Low frequency stereo width processor. Adjust frequency cutoff and width from mono to extra-wide.",
+    "category": "Mastering",
+    "aliases": [
+      "openMaster"
+    ],
+    "bundleNames": {
+      "VST3": [
+        "openBassSpace.vst3",
+        "openMaster.vst3",
+        "Analog Master Strip.vst3"
+      ],
+      "AU": [
+        "openBassSpace.component",
+        "openMaster.component"
+      ]
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "OpenAM01",
+    "repo": "OpenAM01-releases",
+    "name": "OpenAM-01",
+    "description": "SH-01A-inspired polysynth pre-loaded with Alan Marcero's 64-patch SH-01A bank, with 24 voices, dot-matrix LCD, arpeggio, 100-step sequencer, and .PRM patch loading.",
+    "category": "Instrument",
+    "aliases": [
+      "OpenAM-01"
+    ],
+    "bundleNames": {
+      "VST3": "OpenAM-01.vst3"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "OpenAM08",
+    "repo": "OpenAM08-releases",
+    "name": "OpenAM-08",
+    "description": "JP-08-inspired dual-part polysynth pre-loaded with Alan Marcero's JP-08 patch bank, with 24 voices, 16-step sequencer, JUNO-106 and CE-1 choruses, and .PRM backup loading.",
+    "category": "Instrument",
+    "aliases": [
+      "OpenAM-08"
+    ],
+    "bundleNames": {
+      "VST3": "OpenAM-08.vst3"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "OpenAM-SP",
+    "repo": "OpenAM-SP-releases",
+    "name": "OpenAM-SP",
+    "description": "Slim Phatty-inspired monosynth pre-loaded with Alan Marcero's 100-patch Slim Phatty bank, with optional poly mode, dot-matrix LCD, arpeggiator, and hardware SysEx dump loading and saving.",
+    "category": "Instrument",
+    "aliases": [
+      "OpenAMSP"
+    ],
+    "bundleNames": {
+      "VST3": "OpenAM-SP.vst3",
+      "AU": "OpenAM-SP.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
+  },
+  {
+    "id": "winamp-classic-equalizer-vst",
+    "repo": "winamp-classic-equalizer-vst-releases",
+    "name": "Winamp Classic Equalizer",
+    "description": "Ten-band equalizer plugin with 4Front EQ10 and Constant-Q modes.",
+    "category": "Equalizer",
+    "bundleNames": {
+      "VST3": "Winamp Classic Equalizer.vst3"
+    },
+    "screenshotPath": "docs/screenshots/preview.png",
+    "notice": "See the project README for provenance and usage terms."
+  },
+  {
+    "id": "winamp-classic-visualizer-vst",
+    "repo": "winamp-classic-visualizer-vst-releases",
+    "name": "Winamp Classic Visualizer",
+    "description": "Classic spectrum analyzer and oscilloscope display plugin.",
+    "category": "Analyzer",
+    "bundleNames": {
+      "VST3": "Winamp Classic Visualizer.vst3"
+    },
+    "screenshotPath": "docs/screenshots/preview.png",
+    "notice": "See the project README for provenance and usage terms."
+  }
+]
