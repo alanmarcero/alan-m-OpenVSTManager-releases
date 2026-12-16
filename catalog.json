@@ -244,8 +244,7 @@
       "VST3": "OpenAM-NL3.vst3",
       "AU": "OpenAM-NL3.component"
     },
-    "screenshotPath": "docs/screenshots/preview.png",
-    "bundledFallback": true
+    "screenshotPath": "docs/screenshots/preview.png"
   },
   {
     "id": "OpenAM-NL3-HW",
@@ -482,6 +481,21 @@
     },
     "screenshotPath": "docs/screenshots/preview.png",
     "notice": "Requires user-supplied hardware firmware ROM. See the repository README for ROM setup."
+  },
+  {
+    "id": "OpenAM-DM12",
+    "repo": "OpenAM-DM12",
+    "name": "OpenAM-DM12",
+    "description": "Clean-room 36-voice DeepMind 12-inspired analog polyphonic synthesizer with dual DCOs, 12/24 dB ZDF VCF, variable-curve ADSRs, 8-slot mod matrix, 32-step control sequencer, arpeggiator, 128 factory patches, and bit-exact .syx bank loading.",
+    "category": "Instrument",
+    "aliases": [
+      "OpenAMDM12"
+    ],
+    "bundleNames": {
+      "VST3": "OpenAM-DM12.vst3",
+      "AU": "OpenAM-DM12.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png"
   },
   {
     "id": "winamp-classic-equalizer-vst",
