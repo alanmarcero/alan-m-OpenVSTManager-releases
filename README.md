@@ -1,6 +1,6 @@
 # OpenVST Manager
 
-Desktop plugin manager for Alan Marcero's 32 audio plugins. Browse releases, read release notes, install VST3 and Audio Unit builds, and keep plugins up to date directly from GitHub Releases.
+Desktop plugin manager for Alan Marcero's 34 audio plugins. Browse releases, read release notes, install VST3 and Audio Unit builds, and keep plugins up to date directly from GitHub Releases.
 
 [Download the latest release](https://github.com/alanmarcero/alan-m-OpenVSTManager-releases/releases/latest) | [All plugins at alanmarcero.com/plugins](https://alanmarcero.com/plugins)
 
@@ -14,7 +14,7 @@ OpenVST Manager and the plugins it installs are in beta. Windows x64 VST3 builds
 
 - Install VST3 plugins and available Audio Units directly from public GitHub Releases.
 - Install all available plugins or update all installed plugins with one click, or pick an older release version.
-- Search across all 32 plugins by name, category, description, or legacy alias (such as `openMaster`, `openEDMKick`, `OpenAM01`, `OpenNL3`, or `alesis-qs61-emulator`).
+- Search across all 34 plugins by name, category, description, or legacy alias (such as `openMaster`, `openEDMKick`, `OpenAM01`, `OpenNL3`, or `alesis-qs61-emulator`).
 - Choose standard system/user plugin directories or a custom folder, and move or remove managed plugins cleanly.
 - Switch between Light, Dark, and Cyberpunk themes from the main header.
 - Browse cached releases and bundled UI previews offline with no account, subscription, or background service.
@@ -50,9 +50,9 @@ Open Settings inside the app to choose a standard folder or pick a custom path. 
 
 Existing unmanaged plugins are shown separately and are never overwritten or removed unless you confirm. Downloads are verified against GitHub's SHA-256 digests, archive extraction rejects symlinks and unsafe paths, and replacements use staged rollback with installation receipts and crash recovery.
 
-## Included catalog (32 plugins)
+## Included catalog (34 plugins)
 
-Download availability depends on each repository's published releases and your platform. Hardware-level emulators require user-supplied hardware firmware ROMs (see each repository README for ROM setup).
+Download availability depends on each repository's published releases and your platform. Most hardware-level emulators require user-supplied hardware firmware ROMs (see each repository README for ROM setup); `OpenAM-VirusClassic` bundles OS 4.90 Build 061 out of the box.
 
 ### Drums and effects (13)
 
@@ -72,7 +72,7 @@ Download availability depends on each repository's published releases and your p
 | `openTunerEQ` | Equalizer | Five-band musical equalizer with note tuning, chromatic snapping, and spectrum display | [openTunerEQ-releases](https://github.com/alanmarcero/openTunerEQ-releases) |
 | `openBassSpace` | Mastering | Low-frequency stereo width processor with adjustable crossover from mono to wide | [openBassSpace-releases](https://github.com/alanmarcero/openBassSpace-releases) |
 
-### Clean-room synthesizers (5)
+### Clean-room synthesizers (6)
 
 Pre-loaded with Alan Marcero's patch banks. No external ROM dumps required.
 
@@ -83,10 +83,11 @@ Pre-loaded with Alan Marcero's patch banks. No external ROM dumps required.
 | `OpenAM-SP` | Moog Slim Phatty | Monosynth with optional poly mode, 100-patch bank, arpeggiator, and SysEx load/save | [OpenAM-SP-releases](https://github.com/alanmarcero/OpenAM-SP-releases) |
 | `OpenAM-R2` | Prophet Rev2 / '08 | Bi-timbral polysynth with 128-patch Prophet '08 bank and Prophet '08/Rev2 SysEx support | [OpenAM-R2-releases](https://github.com/alanmarcero/OpenAM-R2-releases) |
 | `OpenAM-NL3` | Clavia Nord Lead 3 | Clean-room VA/FM/morphing synth with 256 pre-loaded patches, Dual Unison, and four Morph groups | [alanmarcero.com/plugins](https://alanmarcero.com/plugins) (releases pending) |
+| `OpenAM-DM12` | Behringer DeepMind 12 | 36-voice analog polysynth with dual DCOs, 12/24 dB ZDF VCF, 8-slot mod matrix, and 128 factory patches | [OpenAM-DM12](https://github.com/alanmarcero/OpenAM-DM12) |
 
-### Hardware-level ROM emulators (12)
+### Hardware-level ROM emulators (13)
 
-Open-source emulators running unmodified original firmware on emulated CPUs and DSPs. No copyrighted ROMs are distributed; supply your own legally dumped firmware ROMs per each repository README.
+Open-source emulators running unmodified original firmware on emulated CPUs and DSPs. Supply your own legally dumped firmware ROMs per each repository README, except `OpenAM-VirusClassic` which bundles OS 4.90 Build 061 directly.
 
 | Plugin | Hardware emulated | Architecture | Repository |
 | --- | --- | --- | --- |
@@ -102,6 +103,7 @@ Open-source emulators running unmodified original firmware on emulated CPUs and 
 | `OpenAM-AN1x` | Yamaha AN1x | H8/3002 + dual YSS236-F VOP3 synthesis DSPs + YSS233-F FX | [OpenAM-AN1x](https://github.com/alanmarcero/OpenAM-AN1x) |
 | `OpenAM-JX8P` | Roland JX-8P + PG-800 | Dual HD6303R + Intel 8031 + IR3R05 analog voices + PG-800 deck | [OpenAM-JX8P](https://github.com/alanmarcero/OpenAM-JX8P) |
 | `OpenAM-QS61` | Alesis QS6.1 | Hitachi H8/510 + SG, FX, and Keyscan ASICs + HD44780 LCD | [OpenAM-QS61](https://github.com/alanmarcero/OpenAM-QS61) |
+| `OpenAM-VirusClassic` | Access Virus Classic Keyboard | SAB 80C535-N + DSP56362, 1,024 Singles + 128 Multis; ROM bundled (OS 4.90 Build 061) | [OpenAM-VirusClassic](https://github.com/alanmarcero/OpenAM-VirusClassic) |
 
 ### Winamp Classic ports (2)
 
