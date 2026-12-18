@@ -1,6 +1,6 @@
 # OpenVST Manager
 
-Desktop plugin manager for Alan Marcero's 34 audio plugins. Browse releases, read release notes, install VST3 and Audio Unit builds, and keep plugins up to date directly from GitHub Releases.
+Desktop plugin manager for Alan Marcero's 35 audio plugins. Browse releases, read release notes, install VST3 and Audio Unit builds, and keep plugins up to date directly from GitHub Releases.
 
 [Download the latest release](https://github.com/alanmarcero/alan-m-OpenVSTManager-releases/releases/latest) | [All plugins at alanmarcero.com/plugins](https://alanmarcero.com/plugins)
 
@@ -14,7 +14,7 @@ OpenVST Manager and the plugins it installs are in beta. Windows x64 VST3 builds
 
 - Install VST3 plugins and available Audio Units directly from public GitHub Releases.
 - Install all available plugins or update all installed plugins with one click, or pick an older release version.
-- Search across all 34 plugins by name, category, description, or legacy alias (such as `openMaster`, `openEDMKick`, `OpenAM01`, `OpenNL3`, or `alesis-qs61-emulator`).
+- Search across all 35 plugins by name, category, description, or legacy alias (such as `openMaster`, `openEDMKick`, `OpenAM01`, `OpenNL3`, or `alesis-qs61-emulator`).
 - Choose standard system/user plugin directories or a custom folder, and move or remove managed plugins cleanly.
 - Switch between Light, Dark, and Cyberpunk themes from the main header.
 - Browse cached releases and bundled UI previews offline with no account, subscription, or background service.
@@ -50,7 +50,7 @@ Open Settings inside the app to choose a standard folder or pick a custom path. 
 
 Existing unmanaged plugins are shown separately and are never overwritten or removed unless you confirm. Downloads are verified against GitHub's SHA-256 digests, archive extraction rejects symlinks and unsafe paths, and replacements use staged rollback with installation receipts and crash recovery.
 
-## Included catalog (34 plugins)
+## Included catalog (35 plugins)
 
 Download availability depends on each repository's published releases and your platform. Most hardware-level emulators require user-supplied hardware firmware ROMs (see each repository README for ROM setup); `OpenAM-VirusClassic` bundles OS 4.90 Build 061 and `OpenAM-VirusA` bundles OS 2.80 (`v280g`) out of the box.
 
@@ -85,7 +85,7 @@ Pre-loaded with Alan Marcero's patch banks. No external ROM dumps required.
 | `OpenAM-NL3` | Clavia Nord Lead 3 | Clean-room VA/FM/morphing synth with 256 pre-loaded patches, Dual Unison, and four Morph groups | [alanmarcero.com/plugins](https://alanmarcero.com/plugins) (releases pending) |
 | `OpenAM-DM12` | Behringer DeepMind 12 | 36-voice analog polysynth with dual DCOs, 12/24 dB ZDF VCF, 8-slot mod matrix, and 128 factory patches | [OpenAM-DM12](https://github.com/alanmarcero/OpenAM-DM12) |
 
-### Hardware-level ROM emulators (13)
+### Hardware-level ROM emulators (14)
 
 Open-source emulators running unmodified original firmware on emulated CPUs and DSPs. Supply your own legally dumped firmware ROMs per each repository README, except `OpenAM-VirusClassic` (OS 4.90 Build 061) and `OpenAM-VirusA` (OS 2.80 `v280g`), which bundle their firmware directly.
 
@@ -99,6 +99,7 @@ Open-source emulators running unmodified original firmware on emulated CPUs and 
 | `OpenAM-Pulse` | Waldorf Pulse / Pulse+ | Dual MC68HC11E1 in lockstep + 24 dB/oct ladder filter | [OpenAM-Pulse](https://github.com/alanmarcero/OpenAM-Pulse) |
 | `OpenAM-SX240` | Kawai SX-240 | Dual Intel 8031 + SYN-54 analog voices + triple-phase BBD | [OpenAM-SX240](https://github.com/alanmarcero/OpenAM-SX240) |
 | `OpenAM-TX802` | Yamaha TX802 | HD63B03Y + YM3609/YM2604 FM + live algorithm scope + PCM54HP | [OpenAM-TX802](https://github.com/alanmarcero/OpenAM-TX802) |
+| `OpenAM-TX81Z` | Yamaha TX81Z + DT-81Z | HD63B03XP + YM2414 OPZ FM, DT-81Z programmer, DX7 4-op banks, standalone zero-ROM engine | [OpenAM-TX81Z](https://github.com/alanmarcero/OpenAM-TX81Z) |
 | `OpenAM-AN1x` | Yamaha AN1x | H8/3002 + dual YSS236-F VOP3 synthesis DSPs + YSS233-F FX | [OpenAM-AN1x](https://github.com/alanmarcero/OpenAM-AN1x) |
 | `OpenAM-JX8P` | Roland JX-8P + PG-800 | Dual HD6303R + Intel 8031 + IR3R05 analog voices + PG-800 deck | [OpenAM-JX8P](https://github.com/alanmarcero/OpenAM-JX8P) |
 | `OpenAM-QS61` | Alesis QS6.1 | Hitachi H8/510 + SG, FX, and Keyscan ASICs + HD44780 LCD | [OpenAM-QS61](https://github.com/alanmarcero/OpenAM-QS61) |

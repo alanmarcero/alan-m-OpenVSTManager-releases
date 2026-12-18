@@ -394,6 +394,23 @@
     "notice": "Requires user-supplied hardware firmware ROM. See the repository README for ROM setup."
   },
   {
+    "id": "OpenAM-TX81Z",
+    "repo": "OpenAM-TX81Z",
+    "name": "OpenAM-TX81Z",
+    "description": "Hardware-level 1987 Yamaha TX81Z 8-voice, 8-part, 4-operator, 8-waveform FM synthesizer emulator executing genuine v1.6 HD63B03XP firmware with YM2414 OPZ, instant zero-ROM standalone engine, 128 converted 4-op DX7 voices, DX11-inspired keybed deck, and integrated DTronics DT-81Z programmer.",
+    "category": "Instrument",
+    "aliases": [
+      "OpenAMTX81Z",
+      "OpenAM_TX81Z"
+    ],
+    "bundleNames": {
+      "VST3": "OpenAM-TX81Z.vst3",
+      "AU": "OpenAM-TX81Z.component"
+    },
+    "screenshotPath": "docs/screenshots/preview.png",
+    "notice": "Plays out of the box via the standalone YM2414 engine and bundled .syx banks; supply your own 64 KB TX81Z firmware ROM for full HD63B03XP firmware emulation."
+  },
+  {
     "id": "OpenAM-AN1x",
     "repo": "OpenAM-AN1x",
     "name": "OpenAM-AN1x",
@@ -464,7 +481,7 @@
     "id": "OpenAM-VirusClassic",
     "repo": "OpenAM-VirusClassic",
     "name": "OpenAM-VirusClassic",
-    "description": "Hardware-level Access Virus Classic Keyboard synthesizer emulator executing genuine OS 4.90 Build 061 firmware on emulated SAB 80C535-N and DSP56362 silicon, pre-loaded with all 1,024 factory Single and 128 Multi presets, 24 voices, 16-part multitimbral engine, Reverb, 18 pattern delays, 6-stage phaser, and 32-band vocoder.",
+    "description": "Hardware-level Access Virus Classic Keyboard synthesizer emulator executing genuine OS 4.90 Build 061 firmware on emulated SAB 80C535-N and DSP56362 silicon, pre-loaded with all 1,024 factory Single and 128 Multi presets, 24 voices, 16-part multitimbral engine, Reverb, 17 pattern delays, 6-stage phaser, and 32-band vocoder.",
     "category": "Instrument",
     "aliases": [
       "OpenAMVirusClassic"
@@ -479,7 +496,7 @@
     "id": "OpenAM-VirusA",
     "repo": "OpenAM-VirusA",
     "name": "OpenAM-VirusA",
-    "description": "Hardware-level Access Virus A Keyboard synthesizer emulator executing genuine OS 2.80 (v280g) firmware on emulated SAB 80C535-N and DSP56303 silicon, pre-loaded with all 512 factory Single and 128 Multi presets plus the built-in Demo Song, 12 voices, 16-part multitimbral engine, LFO 3, Arpeggiator, Analog Boost, Delay Color, and 3-tier LED bloom.",
+    "description": "Hardware-level Access Virus A Keyboard synthesizer emulator executing genuine OS 2.80 (v280g) firmware on emulated SAB 80C535-N and DSP56303 silicon, pre-loaded with all 512 Single (256 ROM presets plus 256 writable RAM slots initialized from ROM) and 128 Multi presets plus the built-in Demo Song, 12 voices, 16-part multitimbral engine, LFO 3, Arpeggiator, Analog Boost, Delay Color, and 3-tier LED bloom.",
     "category": "Instrument",
     "aliases": [
       "OpenAMVirusA"
