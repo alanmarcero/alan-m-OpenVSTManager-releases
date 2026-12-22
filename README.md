@@ -76,7 +76,7 @@ Download availability depends on each repository's published releases and your p
 
 Pre-loaded with Alan Marcero's patch banks. No external ROM dumps required.
 
-| Plugin | Inspired by | Summary | Releases |
+| Plugin | Hardware reference | Summary | Releases |
 | --- | --- | --- | --- |
 | `OpenAM-01` | Roland SH-01A | 24-voice polysynth with 64-patch SH-01A bank, arpeggio, 100-step sequencer, and `.PRM` loading | [OpenAM-01-releases](https://github.com/alanmarcero/OpenAM-01-releases) |
 | `OpenAM-08` | Roland JP-08 | Dual-part 24-voice polysynth with JP-08 patch bank, choruses, sequencer, and `.PRM` backup loading | [OpenAM-08-releases](https://github.com/alanmarcero/OpenAM-08-releases) |
@@ -117,4 +117,4 @@ See each repository README for provenance and usage terms.
 
 ## Credits
 
-Inspired by [The Usual Suspects Plugin Manager](https://theusualsuspects.io/downloads/plugin-manager). OpenVST Manager is MIT licensed; individual plugins retain their own licenses and usage terms.
+Built with a similar workflow to [The Usual Suspects Plugin Manager](https://theusualsuspects.io/downloads/plugin-manager). OpenVST Manager is MIT licensed; individual plugins retain their own licenses and usage terms.
