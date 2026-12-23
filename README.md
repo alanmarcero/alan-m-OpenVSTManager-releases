@@ -14,7 +14,7 @@ OpenVST Manager and the plugins it installs are in beta. Windows x64 VST3 builds
 
 - Install VST3 plugins and available Audio Units directly from public GitHub Releases.
 - Install all available plugins or update all installed plugins with one click, or pick an older release version.
-- Search across all 38 plugins by name, category, description, or legacy alias (such as `openMaster`, `openEDMKick`, `OpenAM01`, `OpenNL3`, or `alesis-qs61-emulator`).
+- Search across all 38 plugins by name, category, description, or legacy alias (such as `openMaster`, `openEDMKick`, `OpenAM01`, or `OpenNL3`).
 - Choose standard system/user plugin directories or a custom folder, and move or remove managed plugins cleanly.
 - Switch between Light, Dark, and Cyberpunk themes from the main header.
 - Browse cached releases and bundled UI previews offline with no account, subscription, or background service.
@@ -78,13 +78,13 @@ Pre-loaded with Alan Marcero's patch banks. No external ROM dumps required.
 
 | Plugin | Hardware reference | Summary | Releases |
 | --- | --- | --- | --- |
-| `OpenAM-01` | Roland SH-01A | 24-voice polysynth with 64-patch SH-01A bank, Analog Unison, arpeggio, 100-step sequencer, and `.PRM` loading | [OpenAM-01-releases](https://github.com/alanmarcero/OpenAM-01-releases) |
-| `OpenAM-08` | Roland JP-08 | Dual-part 24-voice polysynth with JP-08 patch bank, Analog Unison, choruses, sequencer, and `.PRM` backup loading | [OpenAM-08-releases](https://github.com/alanmarcero/OpenAM-08-releases) |
-| `OpenAM-SP` | Moog Slim Phatty | Monosynth with optional poly mode, 100-patch bank, Analog Unison, arpeggiator, and SysEx load/save | [OpenAM-SP-releases](https://github.com/alanmarcero/OpenAM-SP-releases) |
+| `OpenAM-01` | SH-01A | 24-voice polysynth with 64-patch SH-01A bank, Analog Unison, arpeggio, 100-step sequencer, and `.PRM` loading | [OpenAM-01-releases](https://github.com/alanmarcero/OpenAM-01-releases) |
+| `OpenAM-08` | JP-08 | Dual-part 24-voice polysynth with JP-08 patch bank, Analog Unison, choruses, sequencer, and `.PRM` backup loading | [OpenAM-08-releases](https://github.com/alanmarcero/OpenAM-08-releases) |
+| `OpenAM-SP` | Slim Phatty | Monosynth with optional poly mode, 100-patch bank, Analog Unison, arpeggiator, and SysEx load/save | [OpenAM-SP-releases](https://github.com/alanmarcero/OpenAM-SP-releases) |
 | `OpenAM-R2` | Prophet Rev2 / '08 | Bi-timbral polysynth with 128-patch Prophet '08 bank, Analog Unison, and Prophet '08/Rev2 SysEx support | [OpenAM-R2-releases](https://github.com/alanmarcero/OpenAM-R2-releases) |
-| `OpenAM-NL3` | Clavia Nord Lead 3 | Clean-room VA/FM/morphing synth with 256 pre-loaded patches, Dual & Analog Unison, and four Morph groups | [OpenAM-NL3-releases](https://github.com/alanmarcero/OpenAM-NL3-releases) |
-| `OpenAM-DM12` | Behringer DeepMind 12 | 36-voice analog polysynth with `Alan M Bank A`, Analog Unison, dual DCOs, 12/24 dB ZDF VCF, and 8-slot mod matrix | [OpenAM-DM12](https://github.com/alanmarcero/OpenAM-DM12) |
-| `OpenAM-ATC1` | Studio Electronics ATC-1 | Monophonic analog synth with 4 switchable filter cartridges (`MINI`, `S.E.M.`, `303`, `2600`), `Alan M Bank A`, and 512 factory presets | [OpenAM-ATC1](https://github.com/alanmarcero/OpenAM-ATC1) |
+| `OpenAM-NL3` | Lead 3 | Clean-room VA/FM/morphing synth with 256 pre-loaded patches, Dual & Analog Unison, and four Morph groups | [OpenAM-NL3-releases](https://github.com/alanmarcero/OpenAM-NL3-releases) |
+| `OpenAM-DM12` | DeepMind 12 | 36-voice analog polysynth with 5 banks (640 preset slots), front-panel Analog Unison, dual DCOs, 12/24 dB ZDF VCF, and 8-slot mod matrix | [OpenAM-DM12](https://github.com/alanmarcero/OpenAM-DM12) |
+| `OpenAM-ATC1` | ATC-1 | Analog synth with 4 switchable filter cartridges (`MINI`, `S.E.M.`, `303`, `2600`), multi-voice Analog Unison, `Alan M Bank A`, and 512 factory presets | [OpenAM-ATC1](https://github.com/alanmarcero/OpenAM-ATC1) |
 
 ### Hardware-level ROM emulators (16)
 
@@ -92,22 +92,22 @@ Open-source emulators executing hardware firmware on emulated CPUs and DSPs, pre
 
 | Plugin | Hardware emulated | Architecture | Repository |
 | --- | --- | --- | --- |
-| `OpenAM-NL3-HW` | Clavia Nord Lead 3 | Motorola MC68331 + 6x DSP56362 running OS v1.20 | [OpenAM-NL3-HW](https://github.com/alanmarcero/OpenAM-NL3-HW) |
-| `OpenAM-NL1` | Clavia Nord Lead 1 | Motorola MC68331 + up to 3x DSP56002 running v2.70 | [OpenAM-NL1](https://github.com/alanmarcero/OpenAM-NL1) |
-| `OpenAM-ProphetVS` | Sequential Circuits Prophet VS | MC68000 OS r1.2 + I-625 oscillators + CEM3379 analog voices | [OpenAM-ProphetVS](https://github.com/alanmarcero/OpenAM-ProphetVS) |
-| `OpenAM-PSS480` | Yamaha PortaSound PSS-480 / 580 | 65C02 firmware + YM3420 2-op FM + YM3419 PCM drums | [OpenAM-PSS480](https://github.com/alanmarcero/OpenAM-PSS480) |
-| `OpenAM-PSS680` | Yamaha PortaSound PSS-680 | 65C02 XE416D00 firmware + YM3420BF + YM3419B drums (standalone FM engine included) | [OpenAM-PSS680](https://github.com/alanmarcero/OpenAM-PSS680) |
-| `OpenAM-Pulse` | Waldorf Pulse / Pulse+ | Dual MC68HC11E1 in lockstep + 24 dB/oct ladder filter | [OpenAM-Pulse](https://github.com/alanmarcero/OpenAM-Pulse) |
-| `OpenAM-SX240` | Kawai SX-240 | Dual Intel 8031 + SYN-54 analog voices + triple-phase BBD | [OpenAM-SX240](https://github.com/alanmarcero/OpenAM-SX240) |
-| `OpenAM-SQ80` | Ensoniq SQ-80 | MC68B09E + ES5503 DOC + 8x CEM3379 analog voices (standalone Cross-Wave engine included) | [OpenAM-SQ80](https://github.com/alanmarcero/OpenAM-SQ80) |
-| `OpenAM-TX802` | Yamaha TX802 | HD63B03Y + YM3609/YM2604 FM + live algorithm scope + PCM54HP | [OpenAM-TX802](https://github.com/alanmarcero/OpenAM-TX802) |
-| `OpenAM-TX81Z` | Yamaha TX81Z + DT-81Z | HD63B03XP + YM2414 OPZ FM, DT-81Z programmer, DX7 4-op banks (standalone zero-ROM engine included) | [OpenAM-TX81Z](https://github.com/alanmarcero/OpenAM-TX81Z) |
-| `OpenAM-AN1x` | Yamaha AN1x | H8/3002 + dual YSS236-F VOP3 synthesis DSPs + YSS233-F FX | [OpenAM-AN1x](https://github.com/alanmarcero/OpenAM-AN1x) |
-| `OpenAM-JX8P` | Roland JX-8P + PG-800 | Dual HD6303R + Intel 8031 + IR3R05 analog voices + PG-800 deck (standalone engine included) | [OpenAM-JX8P](https://github.com/alanmarcero/OpenAM-JX8P) |
-| `OpenAM-AlphaJuno2` | Roland Alpha Juno-2 + PG-300 | Intel 8032 + MB87123 DCO + IR3R05 VCF/VCA + PG-300 deck (standalone engine included) | [OpenAM-AlphaJuno2](https://github.com/alanmarcero/OpenAM-AlphaJuno2) |
-| `OpenAM-QS61` | Alesis QS6.1 | Hitachi H8/510 + SG, FX, and Keyscan ASICs + HD44780 LCD | [OpenAM-QS61](https://github.com/alanmarcero/OpenAM-QS61) |
-| `OpenAM-VirusClassic` | Access Virus Classic Keyboard | SAB 80C535-N + DSP56362, 1,024 Singles + 128 Multis; ROM bundled (OS 4.90 Build 061) | [OpenAM-VirusClassic](https://github.com/alanmarcero/OpenAM-VirusClassic) |
-| `OpenAM-VirusA` | Access Virus A Keyboard | SAB 80C535-N + DSP56303, 512 Singles + 128 Multis + Demo Song; ROM bundled (OS 2.80 v280g) | [OpenAM-VirusA](https://github.com/alanmarcero/OpenAM-VirusA) |
+| `OpenAM-NL3-HW` | Lead 3 | MC68331 + 6x DSP56362 running OS v1.20 + Analog Unison | [OpenAM-NL3-HW](https://github.com/alanmarcero/OpenAM-NL3-HW) |
+| `OpenAM-NL1` | Lead 1 | MC68331 + up to 3x DSP56002 running v2.70 + Analog Unison | [OpenAM-NL1](https://github.com/alanmarcero/OpenAM-NL1) |
+| `OpenAM-ProphetVS` | Prophet VS | MC68000 OS r1.2 + I-625 oscillators + CEM3379 analog voices + Analog Unison | [OpenAM-ProphetVS](https://github.com/alanmarcero/OpenAM-ProphetVS) |
+| `OpenAM-PSS480` | PSS-480 / 580 | 65C02 firmware + YM3420 2-op FM + YM3419 PCM drums | [OpenAM-PSS480](https://github.com/alanmarcero/OpenAM-PSS480) |
+| `OpenAM-PSS680` | PSS-680 | 65C02 XE416D00 firmware + YM3420BF + YM3419B drums (standalone FM engine included) | [OpenAM-PSS680](https://github.com/alanmarcero/OpenAM-PSS680) |
+| `OpenAM-Pulse` | Pulse / Pulse+ | Dual MC68HC11E1 in lockstep + 24 dB/oct ladder filter + Analog Unison | [OpenAM-Pulse](https://github.com/alanmarcero/OpenAM-Pulse) |
+| `OpenAM-SX240` | SX-240 | Dual Intel 8031 + SYN-54 analog voices + triple-phase BBD + Analog Unison | [OpenAM-SX240](https://github.com/alanmarcero/OpenAM-SX240) |
+| `OpenAM-SQ80` | SQ-80 | MC68B09E + ES5503 DOC + 8x CEM3379 analog voices + Analog Unison (standalone Cross-Wave engine included) | [OpenAM-SQ80](https://github.com/alanmarcero/OpenAM-SQ80) |
+| `OpenAM-TX802` | TX802 | HD63B03Y + YM3609/YM2604 FM + live algorithm scope + PCM54HP | [OpenAM-TX802](https://github.com/alanmarcero/OpenAM-TX802) |
+| `OpenAM-TX81Z` | TX81Z + DT-81Z | HD63B03XP + YM2414 OPZ FM, DT-81Z programmer, DX7 4-op banks (standalone zero-ROM engine included) | [OpenAM-TX81Z](https://github.com/alanmarcero/OpenAM-TX81Z) |
+| `OpenAM-AN1x` | AN1x | H8/3002 + dual YSS236-F VOP3 synthesis DSPs + YSS233-F FX + Analog Unison | [OpenAM-AN1x](https://github.com/alanmarcero/OpenAM-AN1x) |
+| `OpenAM-JX8P` | JX-8P + PG-800 | Dual HD6303R + Intel 8031 + IR3R05 analog voices + Analog Unison + PG-800 deck (standalone engine included) | [OpenAM-JX8P](https://github.com/alanmarcero/OpenAM-JX8P) |
+| `OpenAM-AlphaJuno2` | Alpha Juno-2 + PG-300 | Intel 8032 + MB87123 DCO + IR3R05 VCF/VCA + Analog Unison + PG-300 deck (standalone engine included) | [OpenAM-AlphaJuno2](https://github.com/alanmarcero/OpenAM-AlphaJuno2) |
+| `OpenAM-QS61` | QS6.1 | Hitachi H8/510 + SG, FX, and Keyscan ASICs + HD44780 LCD | [OpenAM-QS61](https://github.com/alanmarcero/OpenAM-QS61) |
+| `OpenAM-VirusClassic` | Virus Classic Keyboard | SAB 80C535-N + DSP56362 + Analog Unison, 1,024 Singles + 128 Multis; ROM bundled (OS 4.90 Build 061) | [OpenAM-VirusClassic](https://github.com/alanmarcero/OpenAM-VirusClassic) |
+| `OpenAM-VirusA` | Virus A Keyboard | SAB 80C535-N + DSP56303 + Analog Unison, 512 Singles + 128 Multis + Demo Song; ROM bundled (OS 2.80 v280g) | [OpenAM-VirusA](https://github.com/alanmarcero/OpenAM-VirusA) |
 
 ### Winamp Classic ports (2)
 
