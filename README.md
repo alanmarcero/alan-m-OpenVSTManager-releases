@@ -68,7 +68,7 @@ Download availability depends on each repository's published releases and your p
 | `openSmacker` | Instrument | Tunable snare, tom, FM bell, and rim percussion synth with modal shells, nonlinear wires, and 56 presets | [openSmacker-releases](https://github.com/alanmarcero/openSmacker-releases) |
 | `openHatter` | Instrument | Tunable open hi-hat synth with 6-oscillator metallic matrix, air sizzle, and reverb | [openHatter-releases](https://github.com/alanmarcero/openHatter-releases) |
 | `openSausage` | Creative | Four-knob saturation, reverb, pitch rise, and stereo width processor | [openSausage-releases](https://github.com/alanmarcero/openSausage-releases) |
-| `openDucker` | Dynamics | Host-synced and free-running rhythmic ducking with four recovery curves | [openDucker-releases](https://github.com/alanmarcero/openDucker-releases) |
+| `openDucker` | Dynamics | Host-synced, MIDI, and audio-triggered rhythmic ducking with 16 editable curves | [openDucker-releases](https://github.com/alanmarcero/openDucker-releases) |
 | `openTunerEQ` | Equalizer | Five-band musical equalizer with note tuning, chromatic snapping, and spectrum display | [openTunerEQ-releases](https://github.com/alanmarcero/openTunerEQ-releases) |
 | `openBassSpace` | Mastering | Low-frequency stereo width processor with adjustable crossover from mono to wide | [openBassSpace-releases](https://github.com/alanmarcero/openBassSpace-releases) |
 
