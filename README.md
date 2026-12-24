@@ -67,7 +67,7 @@ Download availability depends on each repository's published releases and your p
 | `openClapper` | Instrument | Tuned EDM/Trance clap synth with multi-burst flam, distortion, and gated reverb | [openClapper-releases](https://github.com/alanmarcero/openClapper-releases) |
 | `openSmacker` | Instrument | Tunable snare, tom, FM bell, and rim percussion synth with modal shells, nonlinear wires, and 56 presets | [openSmacker-releases](https://github.com/alanmarcero/openSmacker-releases) |
 | `openHatter` | Instrument | Tunable open hi-hat synth with 6-oscillator metallic matrix, air sizzle, and reverb | [openHatter-releases](https://github.com/alanmarcero/openHatter-releases) |
-| `openSausage` | Creative | Four-knob saturation, reverb, pitch rise, and stereo width processor | [openSausage-releases](https://github.com/alanmarcero/openSausage-releases) |
+| `openSausage` | Creative | Saturation, reverb, pitch rise, and stereo width processor | [openSausage-releases](https://github.com/alanmarcero/openSausage-releases) |
 | `openDucker` | Dynamics | Host-synced, MIDI, and audio-triggered rhythmic ducking with 16 editable curves | [openDucker-releases](https://github.com/alanmarcero/openDucker-releases) |
 | `openTunerEQ` | Equalizer | Five-band musical equalizer with note tuning, chromatic snapping, and spectrum display | [openTunerEQ-releases](https://github.com/alanmarcero/openTunerEQ-releases) |
 | `openBassSpace` | Mastering | Low-frequency stereo width processor with adjustable crossover from mono to wide | [openBassSpace-releases](https://github.com/alanmarcero/openBassSpace-releases) |
