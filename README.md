@@ -62,10 +62,10 @@ Download availability depends on each repository's published releases and your p
 | `openWallLimiter` | Mastering | Five-character brickwall limiter with filters, true-peak guard, and LUFS metering | [openWallLimiter-releases](https://github.com/alanmarcero/openWallLimiter-releases) |
 | `openGlitchFX` | Creative | Beat-synced 32-step glitch sequencer for stutters, slices, tape stops, and pitch shifts | [openGlitchFX-releases](https://github.com/alanmarcero/openGlitchFX-releases) |
 | `openEDMFilter` | Filter | Dual multimode filters with tempo-synced modulation, envelope followers, and drive | [openEDMFilter-releases](https://github.com/alanmarcero/openEDMFilter-releases) |
-| `openKicker` | Instrument | 12-model tuned kick & 4-layer drum synth with 4-scene pattern sequencer, master HP/LP filters, and 112 presets | [openKicker-releases](https://github.com/alanmarcero/openKicker-releases) |
+| `openKicker` | Instrument | 12-model tuned kick drum synth with note-snapped 3-band EQ, master HP/LP filters, and 112 presets | [openKicker-releases](https://github.com/alanmarcero/openKicker-releases) |
 | `openFruit` | Instrument | 16-track drum sampler and step sequencer with Song mode, 4 pattern pages, key tuning, and root-tone browser | [openFruit-releases](https://github.com/alanmarcero/openFruit-releases) |
 | `openClapper` | Instrument | Tuned EDM/Trance clap synth with multi-burst flam, distortion, and gated reverb | [openClapper-releases](https://github.com/alanmarcero/openClapper-releases) |
-| `openSmacker` | Instrument | Tunable snare, tom, FM bell, and rim percussion synth with modal shells, nonlinear wires, and 56 presets | [openSmacker-releases](https://github.com/alanmarcero/openSmacker-releases) |
+| `openSmacker` | Instrument | Tunable snare, tom, bell, and rim percussion synth with modal shells, nonlinear wires, and 56 presets | [openSmacker-releases](https://github.com/alanmarcero/openSmacker-releases) |
 | `openHatter` | Instrument | Tunable open hi-hat synth with 6-oscillator metallic matrix, air sizzle, and reverb | [openHatter-releases](https://github.com/alanmarcero/openHatter-releases) |
 | `openSausage` | Creative | Saturation, reverb, pitch rise, and stereo width processor | [openSausage-releases](https://github.com/alanmarcero/openSausage-releases) |
 | `openDucker` | Dynamics | Host-synced, MIDI, and audio-triggered rhythmic ducking with 16 editable curves | [openDucker-releases](https://github.com/alanmarcero/openDucker-releases) |
