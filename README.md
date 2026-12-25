@@ -62,15 +62,15 @@ Download availability depends on each repository's published releases and your p
 | `openWallLimiter` | Mastering | Five-character brickwall limiter with filters, true-peak guard, and LUFS metering | [openWallLimiter-releases](https://github.com/alanmarcero/openWallLimiter-releases) |
 | `openGlitchFX` | Creative | Beat-synced 32-step glitch sequencer for stutters, slices, tape stops, and pitch shifts | [openGlitchFX-releases](https://github.com/alanmarcero/openGlitchFX-releases) |
 | `openEDMFilter` | Filter | Dual multimode filters with tempo-synced modulation, envelope followers, and drive | [openEDMFilter-releases](https://github.com/alanmarcero/openEDMFilter-releases) |
-| `openKicker` | Instrument | 12-model tuned kick drum synth with note-snapped 3-band EQ, master HP/LP filters, and 112 presets | [openKicker-releases](https://github.com/alanmarcero/openKicker-releases) |
+| `openKicker` | Instrument | 12-model tuned kick drum synth across Kick and Effects pages with note-snapped 3-band EQ, velocity HP/LP filters, and Beat-4 reverse | [openKicker-releases](https://github.com/alanmarcero/openKicker-releases) |
 | `openFruit` | Instrument | 16-track drum sampler and step sequencer with Song mode, 4 pattern pages, key tuning, and root-tone browser | [openFruit-releases](https://github.com/alanmarcero/openFruit-releases) |
 | `openClapper` | Instrument | Tuned EDM/Trance clap synth with multi-burst flam, distortion, and gated reverb | [openClapper-releases](https://github.com/alanmarcero/openClapper-releases) |
 | `openSmacker` | Instrument | Tunable snare, tom, bell, and rim percussion synth with modal shells, nonlinear wires, and 56 presets | [openSmacker-releases](https://github.com/alanmarcero/openSmacker-releases) |
-| `openHatter` | Instrument | Tunable open hi-hat synth with 6-oscillator metallic matrix, air sizzle, and reverb | [openHatter-releases](https://github.com/alanmarcero/openHatter-releases) |
+| `openHatter` | Instrument | Tunable spun-bronze and air hi-hat synth with 10-model air engine, modal bronze shell resonators, pitch-tracking stick strikes, and gated shimmer reverb | [openHatter-releases](https://github.com/alanmarcero/openHatter-releases) |
 | `openSausage` | Creative | Saturation, reverb, pitch rise, and stereo width processor | [openSausage-releases](https://github.com/alanmarcero/openSausage-releases) |
 | `openDucker` | Dynamics | Host-synced, MIDI, and audio-triggered rhythmic ducking with 16 editable curves | [openDucker-releases](https://github.com/alanmarcero/openDucker-releases) |
 | `openTunerEQ` | Equalizer | Five-band musical equalizer with note tuning, chromatic snapping, and spectrum display | [openTunerEQ-releases](https://github.com/alanmarcero/openTunerEQ-releases) |
-| `openBassSpace` | Mastering | Low-frequency stereo width processor with adjustable crossover from mono to wide | [openBassSpace-releases](https://github.com/alanmarcero/openBassSpace-releases) |
+| `openBassSpace` | Mastering | Dual-band crossover stereo width shaper with low-end mono tightening and upper-band stereo expansion | [openBassSpace-releases](https://github.com/alanmarcero/openBassSpace-releases) |
 
 ### Clean-room synthesizers (7)
 
@@ -107,7 +107,7 @@ Open-source emulators executing hardware firmware on emulated CPUs and DSPs, pre
 | `OpenAM-AlphaJuno2` | Alpha Juno-2 + PG-300 | Intel 8032 + MB87123 DCO + IR3R05 VCF/VCA + Analog Unison + PG-300 deck (standalone engine included) | [OpenAM-AlphaJuno2](https://github.com/alanmarcero/OpenAM-AlphaJuno2) |
 | `OpenAM-QS61` | QS6.1 | Hitachi H8/510 + SG, FX, and Keyscan ASICs + HD44780 LCD | [OpenAM-QS61](https://github.com/alanmarcero/OpenAM-QS61) |
 | `OpenAM-VirusClassic` | Virus Classic Keyboard | SAB 80C535-N + DSP56362 + Analog Unison, 1,024 Singles + 128 Multis; ROM bundled (OS 4.90 Build 061) | [OpenAM-VirusClassic](https://github.com/alanmarcero/OpenAM-VirusClassic) |
-| `OpenAM-VirusA` | Virus A Keyboard | SAB 80C535-N + DSP56303 + Analog Unison, 512 Singles + 128 Multis + Demo Song; ROM bundled (OS 2.80 v280g) | [OpenAM-VirusA](https://github.com/alanmarcero/OpenAM-VirusA) |
+| `OpenAM-VirusA` | Virus A Keyboard | SAB 80C535-N + DSP56303 + Analog Unison, two Alan M banks + 256 factory Singles + 128 Multis + Demo Song; ROM bundled (OS 2.80 v280g) | [OpenAM-VirusA](https://github.com/alanmarcero/OpenAM-VirusA) |
 
 ### Winamp Classic ports (2)
 
