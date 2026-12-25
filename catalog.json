@@ -50,7 +50,7 @@
     "id": "openKicker",
     "repo": "openKicker-releases",
     "name": "openKicker",
-    "description": "12-model tuned kick drum synth across Kick and Effects pages with note-snapped 3-band EQ, velocity HP/LP filters, Locked-In WAV export, Beat-4 reverse, and bitcrush FX.",
+    "description": "12-model tuned kick drum synth across Kick and Effects pages with note-snapped 3-band EQ, velocity HP/LP filters, drag-out WAV export, and Beat-4 reverse.",
     "category": "Instrument",
     "aliases": [
       "openEDMKick"
@@ -83,7 +83,7 @@
     "id": "openClapper",
     "repo": "openClapper-releases",
     "name": "openClapper",
-    "description": "Pitched EDM and trance clap synth with multi-burst up-to-5-hand flam, 12-note chromatic tuning, impact distortion, gated reverb, Patch Library, and zero-latency brickwall limiter.",
+    "description": "Pitched EDM and trance clap synth with multi-burst up-to-5-hand flam, impact distortion, gated reverb, Patch Library, and lookahead brickwall limiter.",
     "category": "Instrument",
     "bundleNames": {
       "VST3": "openClapper.vst3",
@@ -95,7 +95,7 @@
     "id": "openSmacker",
     "repo": "openSmacker-releases",
     "name": "openSmacker",
-    "description": "Tunable percussion synthesizer (v3) with four dedicated synthesis engines (Snare, Clap, Tom, Bell), 56 factory presets, 5-stage master chain, and WAV lock-in.",
+    "description": "Tunable percussion synthesizer (v3) with four dedicated synthesis engines (Snare, Tom, Bell, Rim), 56 factory presets, 5-stage master chain, and WAV lock-in.",
     "category": "Instrument",
     "bundleNames": {
       "VST3": "openSmacker.vst3",
@@ -107,7 +107,7 @@
     "id": "openHatter",
     "repo": "openHatter-releases",
     "name": "openHatter",
-    "description": "Tunable off-beat open hi-hat synth for EDM and trance with 6-oscillator metallic matrix, air sizzle, reverse swell, gated reverb, Patch Library, and Extended Setup drawer.",
+    "description": "Tunable spun-bronze and air hi-hat synth for electronic and trance drums with a 10-model air engine, modal bronze shell resonators, pitch-tracking multi-bounce stick strikes, Hold notes ADSR, gated shimmer reverb, dotted-sixteenth echo, reverse swell, Patch Library, and Extended Setup.",
     "category": "Instrument",
     "bundleNames": {
       "VST3": "openHatter.vst3",
@@ -119,7 +119,7 @@
     "id": "openSausage",
     "repo": "openSausage-releases",
     "name": "openSausage",
-    "description": "Four-knob saturation, reverb, pitch rise, and stereo width processor with selectable saturation algorithms.",
+    "description": "Saturation, reverb, pitch rise, and stereo width processor with selectable algorithm sets.",
     "category": "Creative",
     "bundleNames": {
       "VST3": "openSausage.vst3",
@@ -131,7 +131,7 @@
     "id": "openDucker",
     "repo": "openDucker-releases",
     "name": "openDucker",
-    "description": "Host-synced and free-running rhythmic ducking with four recovery curves, six beat rates, and audition trigger.",
+    "description": "Host-synced, MIDI, and audio-triggered rhythmic ducking with 16 editable curves, optional low-band ducking, lookahead, and an effects rack.",
     "category": "Dynamics",
     "bundleNames": {
       "VST3": "openDucker.vst3",
@@ -265,7 +265,7 @@
     "id": "OpenAM-DM12",
     "repo": "OpenAM-DM12",
     "name": "OpenAM-DM12",
-    "description": "Clean-room 36-voice DeepMind 12-inspired analog-modeled polyphonic synthesizer pre-loaded with 5 banks (640 preset slots including Alan M Bank A, Factory, Synth Wizards, Retro Electro, and AA1 Classic Analog), front-panel Analog Unison, dual AC-coupled DCOs, 12/24 dB ZDF VCF, smooth exponential envelopes, phase-locked LCD scope, 8-slot mod matrix, 32-step control sequencer, arpeggiator, and bit-exact .syx bank loading.",
+    "description": "Clean-room 36-voice DeepMind 12 analog-modeled polyphonic synthesizer pre-loaded with 5 banks (640 preset slots including Alan M Bank A, Factory, Synth Wizards, Retro Electro, and AA1 Classic Analog), front-panel Analog Unison, dual AC-coupled DCOs, 12/24 dB ZDF VCF, smooth exponential envelopes, phase-locked LCD scope, 8-slot mod matrix, 32-step control sequencer, arpeggiator, and bit-exact .syx bank loading.",
     "category": "Instrument",
     "aliases": [
       "OpenAMDM12"
@@ -444,7 +444,7 @@
     "id": "OpenAM-AN1x",
     "repo": "OpenAM-AN1x",
     "name": "OpenAM-AN1x",
-    "description": "Hardware-level 1997 AN1x 10-voice virtual-analog synthesizer emulator executing genuine v1.04 H8/3002 firmware with dual YSS236-F VOP3 synthesis DSPs, YSS233-F multi-effects, Analog Unison, and 128 bundled Alan M Bank A scenes.",
+    "description": "Hardware-level 1997 AN1x 10-voice virtual-analog synthesizer emulator executing genuine v1.04 H8/3002 firmware with dual YSS236-F VOP3 synthesis DSPs, YSS233-F multi-effects, Analog Unison, and 128 bundled Alan M Bank A voices.",
     "category": "Instrument",
     "aliases": [
       "OpenAN1x"
@@ -466,7 +466,7 @@
     "id": "OpenAM-JX8P",
     "repo": "OpenAM-JX8P",
     "name": "OpenAM-JX8P",
-    "description": "Hardware-level 1985 JX-8P 6-voice analog polysynth emulator with standalone DCO/IR3R05/BBD chorus playback across bundled Alan M Bank A and factory patches, Analog Unison, dockable 35-slider PG-800 programmer, and dual HD6303R / Intel 8031 v2.1 firmware ROM emulation.",
+    "description": "Hardware-level 1985 JX-8P 6-voice analog polysynth emulator with standalone DCO/IR3R05/BBD chorus playback across bundled Alan M Bank A and factory patches, Analog Unison, dockable 46-control PG-800 programmer, and dual HD6303R / Intel 8031 v2.1 firmware ROM emulation.",
     "category": "Instrument",
     "aliases": [
       "OpenJX8P"
@@ -560,7 +560,7 @@
     "id": "OpenAM-VirusA",
     "repo": "OpenAM-VirusA",
     "name": "OpenAM-VirusA",
-    "description": "Hardware-level Virus A Keyboard synthesizer emulator executing genuine OS 2.80 (v280g) firmware on emulated SAB 80C535-N and DSP56303 silicon, pre-loaded with Alan M Bank A plus all 512 Single and 128 Multi presets and the built-in Demo Song, 12 voices, Analog Unison, 16-part multitimbral engine, LFO 3, Arpeggiator, Analog Boost, and Delay Color.",
+    "description": "Hardware-level Virus A Keyboard synthesizer emulator executing genuine OS 2.80 (v280g) firmware on emulated SAB 80C535-N and DSP56303 silicon, pre-loaded with two Alan M banks in RAM A/B plus the 256 factory Single and 128 Multi presets and the built-in Demo Song, 12 voices, Analog Unison, 16-part multitimbral engine, LFO 3, Arpeggiator, Analog Boost, and Delay Color.",
     "category": "Instrument",
     "aliases": [
       "OpenAMVirusA"
